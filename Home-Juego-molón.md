@@ -5,3 +5,5 @@ Documento de diseño de juego
 Temática mata bichos tipo Diablo 
 
 [Documento de diseño de estética juego ](https://github.com/CycloPiStudio/3D-Basic/wiki/Artes)
+
+https://img-eshop.cdn.nintendo.net/i/30ddc24d80d1c532c99662c208df1850f3efbc37d25c73e20e6bf21b6052232d.jpg?w=1000
